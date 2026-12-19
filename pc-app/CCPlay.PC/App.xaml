@@ -1,0 +1,14 @@
+﻿<Application x:Class="CCPlay.PC.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             StartupUri="MainWindow.xaml">
+    <Application.Resources>
+        <SolidColorBrush x:Key="Bg" Color="#121816"/>
+        <SolidColorBrush x:Key="Surface" Color="#1A2421"/>
+        <SolidColorBrush x:Key="Line" Color="#2C3A35"/>
+        <SolidColorBrush x:Key="Text" Color="#EDF4F1"/>
+        <SolidColorBrush x:Key="Muted" Color="#A8B8B1"/>
+        <SolidColorBrush x:Key="Brand" Color="#3ECF94"/>
+        <SolidColorBrush x:Key="Danger" Color="#E06B6B"/>
+    </Application.Resources>
+</Application>

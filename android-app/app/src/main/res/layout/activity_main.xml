@@ -1,0 +1,207 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg"
+    android:orientation="vertical"
+    android:padding="10dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/surface"
+        android:padding="10dp"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="CC-Play"
+                android:textColor="@color/text"
+                android:textStyle="bold"
+                android:textSize="20sp" />
+            <TextView
+                android:id="@+id/statusText"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Disconnected"
+                android:textColor="@color/muted" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="8dp"
+            android:gravity="center_vertical">
+
+            <Spinner
+                android:id="@+id/modeSpinner"
+                android:layout_width="150dp"
+                android:layout_height="wrap_content" />
+
+            <EditText
+                android:id="@+id/ipInput"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginStart="8dp"
+                android:hint="PC IP (e.g. 192.168.1.5)"
+                android:textColor="@color/text"
+                android:textColorHint="@color/muted"
+                android:inputType="text" />
+
+            <EditText
+                android:id="@+id/portInput"
+                android:layout_width="90dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:hint="50505"
+                android:text="50505"
+                android:inputType="number"
+                android:textColor="@color/text"
+                android:textColorHint="@color/muted" />
+
+            <Button
+                android:id="@+id/connectBtn"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:text="Connect" />
+
+            <Button
+                android:id="@+id/disconnectBtn"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="6dp"
+                android:text="Stop" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="6dp"
+            android:gravity="center_vertical">
+            <EditText
+                android:id="@+id/profileInput"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:hint="Profile name (per game)"
+                android:text="Default"
+                android:textColor="@color/text"
+                android:textColorHint="@color/muted" />
+            <Button
+                android:id="@+id/saveProfileBtn"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:text="Save Profile" />
+            <Button
+                android:id="@+id/loadProfileBtn"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="6dp"
+                android:text="Load" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:layout_marginTop="8dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+            <Button android:id="@+id/btnLT" android:layout_width="0dp" android:layout_weight="1" android:layout_height="48dp" android:text="LT" />
+            <Button android:id="@+id/btnLB" android:layout_width="0dp" android:layout_weight="1" android:layout_height="48dp" android:layout_marginStart="6dp" android:text="LB" />
+            <Button android:id="@+id/btnBack" android:layout_width="0dp" android:layout_weight="1" android:layout_height="48dp" android:layout_marginStart="6dp" android:text="BACK" />
+            <Button android:id="@+id/btnGuide" android:layout_width="0dp" android:layout_weight="1" android:layout_height="48dp" android:layout_marginStart="6dp" android:text="XBOX" />
+            <Button android:id="@+id/btnStart" android:layout_width="0dp" android:layout_weight="1" android:layout_height="48dp" android:layout_marginStart="6dp" android:text="START" />
+            <Button android:id="@+id/btnRB" android:layout_width="0dp" android:layout_weight="1" android:layout_height="48dp" android:layout_marginStart="6dp" android:text="RB" />
+            <Button android:id="@+id/btnRT" android:layout_width="0dp" android:layout_weight="1" android:layout_height="48dp" android:layout_marginStart="6dp" android:text="RT" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:orientation="horizontal"
+            android:layout_marginTop="8dp">
+
+            <!-- Left side: stick + dpad -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:gravity="center">
+
+                <com.ccplay.controller.JoystickView
+                    android:id="@+id/leftStick"
+                    android:layout_width="180dp"
+                    android:layout_height="180dp" />
+
+                <GridLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:rowCount="3"
+                    android:columnCount="3">
+                    <Space android:layout_width="52dp" android:layout_height="52dp" />
+                    <Button android:id="@+id/btnUp" android:layout_width="52dp" android:layout_height="52dp" android:text="▲" />
+                    <Space android:layout_width="52dp" android:layout_height="52dp" />
+                    <Button android:id="@+id/btnLeft" android:layout_width="52dp" android:layout_height="52dp" android:text="◀" />
+                    <Space android:layout_width="52dp" android:layout_height="52dp" />
+                    <Button android:id="@+id/btnRight" android:layout_width="52dp" android:layout_height="52dp" android:text="▶" />
+                    <Space android:layout_width="52dp" android:layout_height="52dp" />
+                    <Button android:id="@+id/btnDown" android:layout_width="52dp" android:layout_height="52dp" android:text="▼" />
+                    <Space android:layout_width="52dp" android:layout_height="52dp" />
+                </GridLayout>
+            </LinearLayout>
+
+            <!-- Right side: actions + right stick -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:gravity="center">
+
+                <GridLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:rowCount="3"
+                    android:columnCount="3">
+                    <Space android:layout_width="64dp" android:layout_height="64dp" />
+                    <Button android:id="@+id/btnY" android:layout_width="64dp" android:layout_height="64dp" android:text="Y" />
+                    <Space android:layout_width="64dp" android:layout_height="64dp" />
+                    <Button android:id="@+id/btnX" android:layout_width="64dp" android:layout_height="64dp" android:text="X" />
+                    <Space android:layout_width="64dp" android:layout_height="64dp" />
+                    <Button android:id="@+id/btnB" android:layout_width="64dp" android:layout_height="64dp" android:text="B" />
+                    <Space android:layout_width="64dp" android:layout_height="64dp" />
+                    <Button android:id="@+id/btnA" android:layout_width="64dp" android:layout_height="64dp" android:text="A" />
+                    <Space android:layout_width="64dp" android:layout_height="64dp" />
+                </GridLayout>
+
+                <com.ccplay.controller.JoystickView
+                    android:id="@+id/rightStick"
+                    android:layout_width="180dp"
+                    android:layout_height="180dp"
+                    android:layout_marginTop="10dp" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>
