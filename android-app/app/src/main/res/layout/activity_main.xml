@@ -2,15 +2,15 @@
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@color/bg"
+    android:background="#0F1614"
     android:orientation="vertical"
-    android:padding="10dp">
+    android:padding="6dp">
 
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:background="@color/surface"
-        android:padding="10dp"
+        android:background="@drawable/bg_card"
+        android:padding="8dp"
         android:orientation="vertical">
 
         <LinearLayout
@@ -18,190 +18,177 @@
             android:layout_height="wrap_content"
             android:orientation="horizontal"
             android:gravity="center_vertical">
+
             <TextView
-                android:layout_width="0dp"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:background="@drawable/bg_primary"
+                android:gravity="center"
+                android:text="CC"
+                android:textColor="#062A1C"
+                android:textStyle="bold"
+                android:textSize="14sp" />
+
+            <TextView
+                android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:layout_weight="1"
+                android:layout_marginStart="8dp"
                 android:text="CC-Play"
-                android:textColor="@color/text"
+                android:textColor="#EDF4F1"
                 android:textStyle="bold"
                 android:textSize="20sp" />
+
             <TextView
                 android:id="@+id/statusText"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
+                android:layout_marginStart="10dp"
+                android:background="@drawable/bg_button"
+                android:paddingLeft="10dp"
+                android:paddingRight="10dp"
+                android:paddingTop="6dp"
+                android:paddingBottom="6dp"
                 android:text="Disconnected"
-                android:textColor="@color/muted" />
-        </LinearLayout>
+                android:textColor="#A8B8B1"
+                android:textSize="12sp"
+                android:textStyle="bold" />
 
-        <LinearLayout
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:orientation="horizontal"
-            android:layout_marginTop="8dp"
-            android:gravity="center_vertical">
+            <View android:layout_width="0dp" android:layout_height="0dp" android:layout_weight="1" />
 
             <Spinner
                 android:id="@+id/modeSpinner"
-                android:layout_width="150dp"
-                android:layout_height="wrap_content" />
+                android:layout_width="140dp"
+                android:layout_height="40dp"
+                android:background="@drawable/bg_button" />
 
             <EditText
                 android:id="@+id/ipInput"
-                android:layout_width="0dp"
-                android:layout_height="wrap_content"
-                android:layout_weight="1"
-                android:layout_marginStart="8dp"
-                android:hint="PC IP (e.g. 192.168.1.5)"
-                android:textColor="@color/text"
-                android:textColorHint="@color/muted"
+                android:layout_width="170dp"
+                android:layout_height="40dp"
+                android:layout_marginStart="6dp"
+                android:background="@drawable/bg_button"
+                android:paddingLeft="10dp"
+                android:paddingRight="10dp"
+                android:hint="PC IP"
+                android:textColor="#EDF4F1"
+                android:textColorHint="#7F9690"
+                android:textSize="13sp"
                 android:inputType="text" />
 
             <EditText
                 android:id="@+id/portInput"
-                android:layout_width="90dp"
-                android:layout_height="wrap_content"
-                android:layout_marginStart="8dp"
-                android:hint="50505"
+                android:layout_width="72dp"
+                android:layout_height="40dp"
+                android:layout_marginStart="6dp"
+                android:background="@drawable/bg_button"
+                android:gravity="center"
                 android:text="50505"
                 android:inputType="number"
-                android:textColor="@color/text"
-                android:textColorHint="@color/muted" />
+                android:textColor="#EDF4F1"
+                android:textSize="13sp" />
 
-            <Button
-                android:id="@+id/connectBtn"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:layout_marginStart="8dp"
-                android:text="Connect" />
-
-            <Button
-                android:id="@+id/disconnectBtn"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:layout_marginStart="6dp"
-                android:text="Stop" />
-        </LinearLayout>
-
-        <LinearLayout
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:orientation="horizontal"
-            android:layout_marginTop="6dp"
-            android:gravity="center_vertical">
             <EditText
                 android:id="@+id/profileInput"
-                android:layout_width="0dp"
-                android:layout_height="wrap_content"
-                android:layout_weight="1"
-                android:hint="Profile name (per game)"
-                android:text="Default"
-                android:textColor="@color/text"
-                android:textColorHint="@color/muted" />
-            <Button
-                android:id="@+id/saveProfileBtn"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:layout_marginStart="8dp"
-                android:text="Save Profile" />
-            <Button
-                android:id="@+id/loadProfileBtn"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
+                android:layout_width="110dp"
+                android:layout_height="40dp"
                 android:layout_marginStart="6dp"
-                android:text="Load" />
+                android:background="@drawable/bg_button"
+                android:paddingLeft="10dp"
+                android:paddingRight="10dp"
+                android:hint="Profile"
+                android:text="Default"
+                android:textColor="#EDF4F1"
+                android:textColorHint="#7F9690"
+                android:textSize="13sp" />
+
+            <Button android:id="@+id/saveProfileBtn" android:layout_width="wrap_content" android:layout_height="40dp" android:layout_marginStart="6dp" android:minWidth="0dp" android:background="@drawable/bg_button" android:text="Save" android:textAllCaps="false" android:textColor="#DCEAE5" android:textSize="12sp" />
+            <Button android:id="@+id/loadProfileBtn" android:layout_width="wrap_content" android:layout_height="40dp" android:layout_marginStart="4dp" android:minWidth="0dp" android:background="@drawable/bg_button" android:text="Load" android:textAllCaps="false" android:textColor="#DCEAE5" android:textSize="12sp" />
+            <Button android:id="@+id/connectBtn" android:layout_width="wrap_content" android:layout_height="40dp" android:layout_marginStart="6dp" android:minWidth="0dp" android:background="@drawable/bg_primary" android:text="Connect" android:textAllCaps="false" android:textColor="#062A1C" android:textStyle="bold" android:textSize="12sp" />
+            <Button android:id="@+id/disconnectBtn" android:layout_width="wrap_content" android:layout_height="40dp" android:layout_marginStart="4dp" android:minWidth="0dp" android:background="@drawable/bg_danger" android:text="Stop" android:textAllCaps="false" android:textColor="#F3DADA" android:textSize="12sp" />
         </LinearLayout>
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="6dp">
+        <Button android:id="@+id/btnLT" android:layout_width="0dp" android:layout_weight="1" android:layout_height="44dp" android:background="@drawable/bg_button" android:textColor="#EDF4F1" android:text="LT" android:textAllCaps="false" />
+        <Button android:id="@+id/btnLB" android:layout_width="0dp" android:layout_weight="1" android:layout_height="44dp" android:layout_marginStart="4dp" android:background="@drawable/bg_button" android:textColor="#EDF4F1" android:text="LB" android:textAllCaps="false" />
+        <Button android:id="@+id/btnBack" android:layout_width="0dp" android:layout_weight="1" android:layout_height="44dp" android:layout_marginStart="4dp" android:background="@drawable/bg_button" android:textColor="#EDF4F1" android:text="BACK" android:textAllCaps="false" />
+        <Button android:id="@+id/btnGuide" android:layout_width="0dp" android:layout_weight="1" android:layout_height="44dp" android:layout_marginStart="4dp" android:background="@drawable/bg_primary" android:textColor="#062A1C" android:textStyle="bold" android:text="XBOX" android:textAllCaps="false" />
+        <Button android:id="@+id/btnStart" android:layout_width="0dp" android:layout_weight="1" android:layout_height="44dp" android:layout_marginStart="4dp" android:background="@drawable/bg_button" android:textColor="#EDF4F1" android:text="START" android:textAllCaps="false" />
+        <Button android:id="@+id/btnRB" android:layout_width="0dp" android:layout_weight="1" android:layout_height="44dp" android:layout_marginStart="4dp" android:background="@drawable/bg_button" android:textColor="#EDF4F1" android:text="RB" android:textAllCaps="false" />
+        <Button android:id="@+id/btnRT" android:layout_width="0dp" android:layout_weight="1" android:layout_height="44dp" android:layout_marginStart="4dp" android:background="@drawable/bg_button" android:textColor="#EDF4F1" android:text="RT" android:textAllCaps="false" />
     </LinearLayout>
 
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="0dp"
         android:layout_weight="1"
-        android:orientation="vertical"
-        android:layout_marginTop="8dp">
+        android:orientation="horizontal"
+        android:layout_marginTop="6dp">
 
         <LinearLayout
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:orientation="horizontal"
-            android:gravity="center_vertical">
-            <Button android:id="@+id/btnLT" android:layout_width="0dp" android:layout_weight="1" android:layout_height="48dp" android:text="LT" />
-            <Button android:id="@+id/btnLB" android:layout_width="0dp" android:layout_weight="1" android:layout_height="48dp" android:layout_marginStart="6dp" android:text="LB" />
-            <Button android:id="@+id/btnBack" android:layout_width="0dp" android:layout_weight="1" android:layout_height="48dp" android:layout_marginStart="6dp" android:text="BACK" />
-            <Button android:id="@+id/btnGuide" android:layout_width="0dp" android:layout_weight="1" android:layout_height="48dp" android:layout_marginStart="6dp" android:text="XBOX" />
-            <Button android:id="@+id/btnStart" android:layout_width="0dp" android:layout_weight="1" android:layout_height="48dp" android:layout_marginStart="6dp" android:text="START" />
-            <Button android:id="@+id/btnRB" android:layout_width="0dp" android:layout_weight="1" android:layout_height="48dp" android:layout_marginStart="6dp" android:text="RB" />
-            <Button android:id="@+id/btnRT" android:layout_width="0dp" android:layout_weight="1" android:layout_height="48dp" android:layout_marginStart="6dp" android:text="RT" />
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center">
+
+            <com.ccplay.controller.JoystickView
+                android:id="@+id/leftStick"
+                android:layout_width="160dp"
+                android:layout_height="160dp" />
+
+            <GridLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:rowCount="3"
+                android:columnCount="3"
+                android:useDefaultMargins="true">
+                <Space android:layout_width="52dp" android:layout_height="52dp" />
+                <Button android:id="@+id/btnUp" android:layout_width="52dp" android:layout_height="52dp" android:minWidth="0dp" android:minHeight="0dp" android:background="@drawable/bg_button" android:textColor="#EDF4F1" android:text="▲" />
+                <Space android:layout_width="52dp" android:layout_height="52dp" />
+                <Button android:id="@+id/btnLeft" android:layout_width="52dp" android:layout_height="52dp" android:minWidth="0dp" android:minHeight="0dp" android:background="@drawable/bg_button" android:textColor="#EDF4F1" android:text="◀" />
+                <Space android:layout_width="52dp" android:layout_height="52dp" />
+                <Button android:id="@+id/btnRight" android:layout_width="52dp" android:layout_height="52dp" android:minWidth="0dp" android:minHeight="0dp" android:background="@drawable/bg_button" android:textColor="#EDF4F1" android:text="▶" />
+                <Space android:layout_width="52dp" android:layout_height="52dp" />
+                <Button android:id="@+id/btnDown" android:layout_width="52dp" android:layout_height="52dp" android:minWidth="0dp" android:minHeight="0dp" android:background="@drawable/bg_button" android:textColor="#EDF4F1" android:text="▼" />
+                <Space android:layout_width="52dp" android:layout_height="52dp" />
+            </GridLayout>
         </LinearLayout>
 
         <LinearLayout
-            android:layout_width="match_parent"
-            android:layout_height="0dp"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
             android:layout_weight="1"
-            android:orientation="horizontal"
-            android:layout_marginTop="8dp">
+            android:orientation="vertical"
+            android:gravity="center">
 
-            <!-- Left side: stick + dpad -->
-            <LinearLayout
-                android:layout_width="0dp"
-                android:layout_height="match_parent"
-                android:layout_weight="1"
-                android:orientation="vertical"
-                android:gravity="center">
+            <GridLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:rowCount="3"
+                android:columnCount="3"
+                android:useDefaultMargins="true">
+                <Space android:layout_width="62dp" android:layout_height="62dp" />
+                <Button android:id="@+id/btnY" android:layout_width="62dp" android:layout_height="62dp" android:minWidth="0dp" android:minHeight="0dp" android:background="@drawable/bg_button" android:textColor="#F4D67A" android:textStyle="bold" android:textSize="18sp" android:text="Y" />
+                <Space android:layout_width="62dp" android:layout_height="62dp" />
+                <Button android:id="@+id/btnX" android:layout_width="62dp" android:layout_height="62dp" android:minWidth="0dp" android:minHeight="0dp" android:background="@drawable/bg_button" android:textColor="#7EC8FF" android:textStyle="bold" android:textSize="18sp" android:text="X" />
+                <Space android:layout_width="62dp" android:layout_height="62dp" />
+                <Button android:id="@+id/btnB" android:layout_width="62dp" android:layout_height="62dp" android:minWidth="0dp" android:minHeight="0dp" android:background="@drawable/bg_button" android:textColor="#FF8C8C" android:textStyle="bold" android:textSize="18sp" android:text="B" />
+                <Space android:layout_width="62dp" android:layout_height="62dp" />
+                <Button android:id="@+id/btnA" android:layout_width="62dp" android:layout_height="62dp" android:minWidth="0dp" android:minHeight="0dp" android:background="@drawable/bg_button" android:textColor="#7EF0A8" android:textStyle="bold" android:textSize="18sp" android:text="A" />
+                <Space android:layout_width="62dp" android:layout_height="62dp" />
+            </GridLayout>
 
-                <com.ccplay.controller.JoystickView
-                    android:id="@+id/leftStick"
-                    android:layout_width="180dp"
-                    android:layout_height="180dp" />
-
-                <GridLayout
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:layout_marginTop="10dp"
-                    android:rowCount="3"
-                    android:columnCount="3">
-                    <Space android:layout_width="52dp" android:layout_height="52dp" />
-                    <Button android:id="@+id/btnUp" android:layout_width="52dp" android:layout_height="52dp" android:text="▲" />
-                    <Space android:layout_width="52dp" android:layout_height="52dp" />
-                    <Button android:id="@+id/btnLeft" android:layout_width="52dp" android:layout_height="52dp" android:text="◀" />
-                    <Space android:layout_width="52dp" android:layout_height="52dp" />
-                    <Button android:id="@+id/btnRight" android:layout_width="52dp" android:layout_height="52dp" android:text="▶" />
-                    <Space android:layout_width="52dp" android:layout_height="52dp" />
-                    <Button android:id="@+id/btnDown" android:layout_width="52dp" android:layout_height="52dp" android:text="▼" />
-                    <Space android:layout_width="52dp" android:layout_height="52dp" />
-                </GridLayout>
-            </LinearLayout>
-
-            <!-- Right side: actions + right stick -->
-            <LinearLayout
-                android:layout_width="0dp"
-                android:layout_height="match_parent"
-                android:layout_weight="1"
-                android:orientation="vertical"
-                android:gravity="center">
-
-                <GridLayout
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:rowCount="3"
-                    android:columnCount="3">
-                    <Space android:layout_width="64dp" android:layout_height="64dp" />
-                    <Button android:id="@+id/btnY" android:layout_width="64dp" android:layout_height="64dp" android:text="Y" />
-                    <Space android:layout_width="64dp" android:layout_height="64dp" />
-                    <Button android:id="@+id/btnX" android:layout_width="64dp" android:layout_height="64dp" android:text="X" />
-                    <Space android:layout_width="64dp" android:layout_height="64dp" />
-                    <Button android:id="@+id/btnB" android:layout_width="64dp" android:layout_height="64dp" android:text="B" />
-                    <Space android:layout_width="64dp" android:layout_height="64dp" />
-                    <Button android:id="@+id/btnA" android:layout_width="64dp" android:layout_height="64dp" android:text="A" />
-                    <Space android:layout_width="64dp" android:layout_height="64dp" />
-                </GridLayout>
-
-                <com.ccplay.controller.JoystickView
-                    android:id="@+id/rightStick"
-                    android:layout_width="180dp"
-                    android:layout_height="180dp"
-                    android:layout_marginTop="10dp" />
-            </LinearLayout>
+            <com.ccplay.controller.JoystickView
+                android:id="@+id/rightStick"
+                android:layout_width="160dp"
+                android:layout_height="160dp"
+                android:layout_marginTop="6dp" />
         </LinearLayout>
     </LinearLayout>
 </LinearLayout>
