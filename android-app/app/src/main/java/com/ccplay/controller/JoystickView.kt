@@ -1,4 +1,4 @@
-﻿package com.ccplay.controller
+package com.ccplay.controller
 
 import android.content.Context
 import android.graphics.Canvas

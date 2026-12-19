@@ -1,4 +1,4 @@
-﻿package com.ccplay.controller
+package com.ccplay.controller
 
 import android.annotation.SuppressLint
 import android.os.Bundle

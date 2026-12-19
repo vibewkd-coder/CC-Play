@@ -1,1 +1,1 @@
-﻿-keep class com.ccplay.controller.** { *; }
+-keep class com.ccplay.controller.** { *; }

@@ -1,4 +1,4 @@
-﻿package com.ccplay.controller
+package com.ccplay.controller
 
 import android.bluetooth.BluetoothAdapter
 import android.bluetooth.BluetoothSocket

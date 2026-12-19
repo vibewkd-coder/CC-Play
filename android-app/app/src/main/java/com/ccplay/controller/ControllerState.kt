@@ -1,4 +1,4 @@
-﻿package com.ccplay.controller
+package com.ccplay.controller
 
 class ControllerState {
     var seq: Long = 0
